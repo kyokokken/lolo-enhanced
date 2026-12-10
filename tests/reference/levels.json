@@ -1,0 +1,1882 @@
+{
+ "source_body_sha1": "adfe24b8cfb6411ddea238058d027ec0458fa3c4",
+ "levels": [
+  {
+   "index": 0,
+   "name": "1-1",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 24,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 1,
+   "name": "1-2",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 6,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 4,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 2,
+   "name": "1-3",
+   "hearts": [
+    {
+     "row": 8,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 12,
+     "shots": 2
+    },
+    {
+     "row": 16,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 18,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 3,
+   "name": "1-4",
+   "hearts": [
+    {
+     "row": 12,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 16,
+     "col": 18,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 4,
+   "name": "1-5",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 6,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 5,
+   "name": "2-1",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 24,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 6,
+   "name": "2-2",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 20,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 7,
+   "name": "2-3",
+   "hearts": [
+    {
+     "row": 8,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 22,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 8,
+   "name": "2-4",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 14,
+     "shots": 2
+    },
+    {
+     "row": 10,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 18,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "hammer",
+     "after": 7
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "name": "2-5",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 6,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 4,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "arrow",
+     "after": 3
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": "3-1",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 14,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 24,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "bridge",
+     "after": 5
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": "3-2",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 12,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 12,
+   "name": "3-3",
+   "hearts": [
+    {
+     "row": 8,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 22,
+     "shots": 2
+    },
+    {
+     "row": 20,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 18,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 13,
+   "name": "3-4",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 16,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 14,
+   "name": "3-5",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 18,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 15,
+   "name": "4-1",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 22,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 16,
+   "name": "4-2",
+   "hearts": [
+    {
+     "row": 12,
+     "col": 12,
+     "shots": 2
+    },
+    {
+     "row": 12,
+     "col": 16,
+     "shots": 2
+    },
+    {
+     "row": 18,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 14,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 17,
+   "name": "4-3",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 4,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 18,
+   "name": "4-4",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 24,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "bridge",
+     "after": 3
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "name": "4-5",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 4,
+     "col": 24,
+     "shots": 2
+    },
+    {
+     "row": 8,
+     "col": 14,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 20,
+   "name": "5-1",
+   "hearts": [
+    {
+     "row": 10,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 8,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 21,
+   "name": "5-2",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 8,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "arrow",
+     "after": 4
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "name": "5-3",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 8,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 10,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 10,
+     "col": 18,
+     "shots": 2
+    },
+    {
+     "row": 10,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 14,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 18,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 20,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 6,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 23,
+   "name": "5-4",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 18,
+     "shots": 2
+    },
+    {
+     "row": 18,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 22,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "bridge",
+     "after": 3
+    },
+    {
+     "kind": "bridge",
+     "after": 5
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "name": "5-5",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 8,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 25,
+   "name": "6-1",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 14,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 26,
+   "name": "6-2",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 6,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 24,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 27,
+   "name": "6-3",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 12,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 28,
+   "name": "6-4",
+   "hearts": [
+    {
+     "row": 8,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 12,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 18,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "bridge",
+     "after": 3
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "name": "6-5",
+   "hearts": [
+    {
+     "row": 8,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 22,
+     "col": 20,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 30,
+   "name": "7-1",
+   "hearts": [
+    {
+     "row": 10,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 22,
+     "shots": 2
+    },
+    {
+     "row": 16,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 16,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 31,
+   "name": "7-2",
+   "hearts": [
+    {
+     "row": 24,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 16,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 32,
+   "name": "7-3",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 8,
+     "shots": 2
+    },
+    {
+     "row": 16,
+     "col": 20,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 33,
+   "name": "7-4",
+   "hearts": [
+    {
+     "row": 8,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 12,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "arrow",
+     "after": 3
+    },
+    {
+     "kind": "arrow",
+     "after": 4
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "name": "7-5",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 20,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "arrow",
+     "after": 3
+    },
+    {
+     "kind": "arrow",
+     "after": 7
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "name": "8-1",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 8,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 6,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "hammer",
+     "after": 5
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "name": "8-2",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 20,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 14,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 37,
+   "name": "8-3",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 10,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 22,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 38,
+   "name": "8-4",
+   "hearts": [
+    {
+     "row": 10,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 14,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 39,
+   "name": "8-5",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 4,
+     "col": 22,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 24,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 14,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 40,
+   "name": "9-1",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 6,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 41,
+   "name": "9-2",
+   "hearts": [
+    {
+     "row": 14,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 16,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 14,
+     "col": 24,
+     "shots": 2
+    },
+    {
+     "row": 18,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 14,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 22,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 42,
+   "name": "9-3",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 12,
+     "col": 18,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 4,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 43,
+   "name": "9-4",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 6,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 8,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 14,
+     "shots": 2
+    }
+   ],
+   "powers": [
+    {
+     "kind": "bridge",
+     "after": 3
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "name": "9-5",
+   "hearts": [
+    {
+     "row": 16,
+     "col": 12,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 22,
+     "col": 18,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 45,
+   "name": "10-1",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 24,
+     "shots": 2
+    },
+    {
+     "row": 16,
+     "col": 6,
+     "shots": 0
+    },
+    {
+     "row": 16,
+     "col": 10,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 4,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 46,
+   "name": "10-2",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 16,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 24,
+     "shots": 2
+    },
+    {
+     "row": 22,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 24,
+     "shots": 0
+    }
+   ],
+   "powers": []
+  },
+  {
+   "index": 47,
+   "name": "10-3",
+   "hearts": [
+    {
+     "row": 4,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 4,
+     "col": 24,
+     "shots": 2
+    },
+    {
+     "row": 18,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 18,
+     "col": 14,
+     "shots": 2
+    },
+    {
+     "row": 18,
+     "col": 20,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 4,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 24,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "hammer",
+     "after": 7
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "name": "10-4",
+   "hearts": [
+    {
+     "row": 10,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 10,
+     "col": 24,
+     "shots": 2
+    },
+    {
+     "row": 14,
+     "col": 4,
+     "shots": 2
+    },
+    {
+     "row": 24,
+     "col": 8,
+     "shots": 0
+    },
+    {
+     "row": 24,
+     "col": 20,
+     "shots": 0
+    }
+   ],
+   "powers": [
+    {
+     "kind": "hammer",
+     "after": 4
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "name": "10-5",
+   "hearts": [
+    {
+     "row": 6,
+     "col": 22,
+     "shots": 2
+    }
+   ],
+   "powers": []
+  }
+ ]
+}

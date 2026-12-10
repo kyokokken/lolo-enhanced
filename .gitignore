@@ -1,0 +1,11 @@
+# ROMs and dumps: never in the repository
+rom/
+*.nes
+*.NES
+*.zip
+# build output, Mesen captures, private disassembly
+build/
+research/local/
+*.mss
+*.cdl
+__pycache__/

@@ -1,0 +1,16 @@
+[project]
+name = "lolo-enhanced"
+version = "1.0.0"
+description = "BPS patch for Adventures of Lolo (USA): shows which hearts give shots and how many hearts each power needs"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-m 'not slow'"
+tmp_path_retention_policy = "failed"
+markers = [
+    "mesen: needs the ROM in rom/ and mesen-agent",
+    "slow: sweeps over every level",
+]

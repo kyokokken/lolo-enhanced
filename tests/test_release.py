@@ -1,6 +1,7 @@
 """What the public repository ships: the two patches, the README, and never the ROM."""
 
 import hashlib
+import re
 import subprocess
 import zlib
 
@@ -78,3 +79,13 @@ def test_readme_claims_only_what_was_tested():
         assert false not in text, false
     for honest in ("frame counter", "ending", "not included", "screen is off"):
         assert honest in text, honest
+
+
+def test_readme_demo_is_an_animated_webp():
+    """GitHub never autoplays README videos; an animated WebP plays and loops by itself."""
+    images = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", README.read_text())
+    assert images == ["docs/images/demo.webp"]
+    data = (ROOT / images[0]).read_bytes()
+    assert data[:4] == b"RIFF" and data[8:12] == b"WEBP"
+    assert b"ANIM" in data[:64] and data.count(b"ANMF") > 100
+    assert len(data) <= 1_000_000

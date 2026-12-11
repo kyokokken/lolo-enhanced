@@ -5,7 +5,7 @@ A patch for *Adventures of Lolo* (NES, USA) that takes the trial and error out o
 - **Which hearts give Magic Shots.** In the original every heart looks the same, and you find out only by taking it. Here the hearts that give shots are orange.
 - **When each power arrives.** In the original the boxes under "PW" show the power, but not how many hearts it needs. Here a digit next to each box counts them down.
 
-![Original and Lolo Enhanced side by side in room 2-4](docs/images/demo.gif)
+![Original and Lolo Enhanced side by side in room 2-4](docs/images/demo.webp)
 
 Everything else plays as in the original. Version 1.0.
 
